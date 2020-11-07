@@ -6,6 +6,8 @@
 - [[お問い合わせ]]
 
 ## 各部名称
+<details>
+<summary>タップすると展開されます。</summary>
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
 機能の選択や各種設定を行います。<br>
@@ -24,7 +26,7 @@
 
 - **Micro USBポート**  
 ここにUSBケーブルを接続します。   
-
+</details>
 
 ## 使い方
 <details>
